@@ -42,7 +42,7 @@ brews:
       owner: jmoney
       name: homebrew-aws
     folder: Formula
-    homepage:  https://www.jmoney.dev
+    homepage:  https://jmoney.monette.io
     description: Collection of scripts that analyze easily correctable items to save money in AWS.
     test: |
       system "#{bin}/aws-cost-maintenance -h"
